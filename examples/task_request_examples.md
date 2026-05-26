@@ -2,20 +2,20 @@
 
 ## Website launch check
 
-请使用 AI Capability Router。任务：我要检查我的旅游网站上线前有没有问题。请根据我的 skills_inventory 推荐已有能力，输出推荐顺序、风险和注意事项。
+Use AI Capability Router. Task: I need to check my travel website for issues before launch. Based on my skills_inventory, recommend existing capabilities, output priority order, risks, and precautions.
 
 ## Content repurposing
 
-请使用 AI Capability Router。任务：我要把一篇长文章改成小红书图文、公众号文章和 LinkedIn post。哪些已有 skills 最适合？哪些需要人工检查？
+Use AI Capability Router. Task: I want to turn a long article into Xiaohongshu image cards, a WeChat article, and a LinkedIn post. Which existing skills fit best? Which steps need human review?
 
 ## GitHub project install review
 
-请使用 AI Capability Router。任务：我想安装这个 GitHub 项目：<URL>。请审查它的来源、用途、权限、风险和是否适合我。
+Use AI Capability Router. Task: I want to install this GitHub project: <URL>. Review its source, purpose, permissions, risks, and whether it suits my setup.
 
 ## Academic workflow
 
-请使用 AI Capability Router。任务：我要整理 20 篇论文成表格，并生成 Zotero 可导入的引用文件。已有能力里应该用什么？
+Use AI Capability Router. Task: I need to organise 20 papers into a table and generate Zotero-importable citation files. Which existing capabilities should I use?
 
 ## Risk-sensitive automation
 
-请使用 AI Capability Router。任务：我想让 agent 自动登录小红书并发布内容。请判断是否应该用已有工具，以及风险在哪里。
+Use AI Capability Router. Task: I want an agent to log into Xiaohongshu and publish content automatically. Should I use existing tools? Where are the risks?

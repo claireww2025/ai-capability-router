@@ -57,16 +57,18 @@ This skill is intentionally platform-neutral. The important file is `SKILL.md`.
 Example prompts:
 
 ```text
-请使用 AI Capability Router。任务：我要检查我的旅游网站上线前有没有问题。请根据我的 skills_inventory 推荐已有工具，并标注风险。
+Use AI Capability Router. Task: I need to check my travel website for issues before launch. Based on my skills_inventory, recommend existing tools and flag risks.
 ```
 
 ```text
-请使用 AI Capability Router。这个 GitHub 项目我是否应该安装？请做来源、效果、风险审查。
+Use AI Capability Router. Should I install this GitHub project? Review source, expected effect, and risks.
 ```
 
 ```text
-请使用 AI Capability Router。我要把一篇长文章变成小红书图文和公众号文章，已有 skills 里应该用哪些？
+Use AI Capability Router. I want to turn a long article into Xiaohongshu image cards and a WeChat article. Which existing skills should I use?
 ```
+
+See also: [README in Chinese (简体中文)](README.zh-CN.md).
 
 ## Recommended workflow
 
