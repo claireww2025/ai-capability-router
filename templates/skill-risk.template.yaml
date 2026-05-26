@@ -1,0 +1,37 @@
+name: <skill_name>
+source_type: <official_builtin | official_plugin | github_open_source | third_party_skill | self_written | npm_package | pip_package | brew_package | commercial_saas | unknown>
+source_url: <url_or_blank>
+maintainer: <maintainer_or_unknown>
+license: <license_or_unknown>
+status: <active | testing | cautious | deprecated | archived>
+
+permissions:
+  executes_commands: false
+  installs_dependencies: false
+  reads_local_files: false
+  writes_local_files: false
+  deletes_files: false
+  network_access: false
+  requires_api_key: false
+  handles_personal_data: false
+  handles_credentials: false
+  auto_login_or_post: false
+  sends_messages_or_emails: false
+  performs_crawling: false
+  uses_long_term_memory: false
+  syncs_to_remote_git: false
+  changes_agent_config: false
+
+risk_level: unknown
+risk_score: null
+risk_reasons: []
+
+summary: <what_this_skill_does>
+best_for:
+  - <task_it_is_good_for>
+not_for:
+  - <task_it_should_not_be_used_for>
+
+tested_status: <not_tested | tested_ok | tested_failed>
+last_reviewed: <YYYY-MM-DD>
+review_notes: <short_notes>

@@ -1,0 +1,50 @@
+# Secrets and environment files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.secret
+secrets.*
+credentials.json
+tokens.json
+cookies.json
+
+# Personal/private skill inventories and risk profiles
+skills_inventory.yaml
+skill-risk.yaml
+private/
+personal/
+local/
+
+# Databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# macOS / system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp

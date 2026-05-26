@@ -1,0 +1,55 @@
+skills:
+  - name: baoyu-xiaohongshu
+    type: skill
+    source_type: github_open_source
+    source_url: https://github.com/JimLiu/baoyu-skills
+    description: 将文章快速改写为小红书图文卡片。
+    category: content_production
+    status: testing
+    tags: [xiaohongshu, content, repurpose]
+    risk_level: medium
+    notes: 适合生成初稿，发布前需要人工检查语气和敏感词。
+
+  - name: Lighthouse
+    type: cli_tool
+    source_type: official_plugin
+    source_url: https://github.com/GoogleChrome/lighthouse
+    description: 检查网页性能、SEO、可访问性和最佳实践。
+    category: website_qa
+    status: active
+    tags: [website, seo, performance]
+    risk_level: low
+    notes: 适合网站上线前单页检查，不能替代完整用户流程测试。
+
+  - name: Playwright
+    type: cli_tool
+    source_type: official_plugin
+    source_url: https://github.com/microsoft/playwright
+    description: 浏览器自动化和端到端测试工具。
+    category: website_qa
+    status: testing
+    tags: [website, testing, e2e]
+    risk_level: medium
+    notes: 需要写测试脚本，可能会模拟点击、表单提交等操作。
+
+  - name: lychee
+    type: cli_tool
+    source_type: github_open_source
+    source_url: https://github.com/lycheeverse/lychee
+    description: 检查网站死链和不可访问的链接。
+    category: website_qa
+    status: active
+    tags: [website, links, qa]
+    risk_level: low
+    notes: 适合检查静态链接，动态链接可能误报。
+
+  - name: claude-mem
+    type: github_project
+    source_type: third_party_skill
+    source_url: https://github.com/thedotmack/claude-mem
+    description: 为 Claude Code 提供长期记忆能力。
+    category: memory_management
+    status: cautious
+    tags: [memory, context, persistent]
+    risk_level: high
+    notes: 涉及长期记忆和可能的本地/隐私数据，必须审查后使用。

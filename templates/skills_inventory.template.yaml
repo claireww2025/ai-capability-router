@@ -1,0 +1,11 @@
+skills:
+  - name: <capability_name>
+    type: <skill | cli_tool | mcp | agent | prompt | github_project | saas | script | other>
+    source_type: <official_builtin | official_plugin | github_open_source | third_party_skill | self_written | npm_package | pip_package | brew_package | commercial_saas | unknown>
+    source_url: <url_or_blank>
+    description: <one_sentence_description>
+    category: <content_production | website_development | website_qa | academic_research | data_processing | coding | automation_agent_workflow | memory_management | account_sensitive | crawling_scraping | other>
+    status: <active | testing | cautious | deprecated | archived>
+    tags: []
+    risk_level: <low | medium | high | unknown>
+    notes: <short_note>
